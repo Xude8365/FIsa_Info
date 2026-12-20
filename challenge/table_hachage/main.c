@@ -12,6 +12,7 @@
 void test()
 {
 	Hashtab t = create_empty_hashtab(5);
+	//Hashtab t = create_empty_hashtab(10);
 	Gps *c;
 	bool b;
 	char buff[128];
@@ -37,6 +38,8 @@ void test()
 	set("Paris", t, c);
 
 	print_tab(t);
+	printf("Toutes les cles :\n");
+	print_tab_keys(t);
 
 	printf("Saisir une ville : ");
 	scanf("%s", buff);

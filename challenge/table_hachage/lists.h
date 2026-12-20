@@ -1,6 +1,6 @@
 #ifndef __LISTES_H__
 #define __LISTES_H__
-
+#include <stdbool.h>
 #include "data_types.h"
 
 // Définition des types

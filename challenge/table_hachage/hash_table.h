@@ -42,7 +42,7 @@ bool get(char *s, Hashtab t, Gps **res) ;
 void set(char *s, Hashtab t, Gps *e) ;
 
 void print_tab(Hashtab t) ;
-
+void print_tab_keys(Hashtab t);
 // Fonctions privées
 
 // List raw_access(Hashtab t, char *key) ;

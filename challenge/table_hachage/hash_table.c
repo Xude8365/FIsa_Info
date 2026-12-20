@@ -10,6 +10,7 @@
 #include <string.h>
 #include "hash_table.h"
 
+
 // Private functions
 
 int fonction_hachage(char *s)
@@ -101,4 +102,21 @@ void print_tab(Hashtab t)
 		print_list(t.tab[i]);
 		printf("\n");
 	}
+}
+// print_tab_keys : parcourt la table de hachage et affiche toutes les clés
+void print_tab_keys(Hashtab t)
+{
+    int i;
+    List l;
+    Data tmp;
+    for (i = 0; i < t.size; i++)
+    {
+        l = t.tab[i];
+        while (!is_empty_list(l))
+        {
+            tmp = head(l);
+            printf("%s\n", tmp.key);
+            l = tail(l);
+        }
+    }
 }
